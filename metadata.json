@@ -1,0 +1,6 @@
+{
+  "name": "Calculadora de Preço de Venda",
+  "description": "Calculadora de preço de venda para obter margem de lucro sobre o preço final.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
